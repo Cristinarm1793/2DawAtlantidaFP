@@ -1,0 +1,58 @@
+El objetivo de esta actividad es darle forma dependiendo del usuario que se haya conectado, las funcionalidades cambiarán.
+
+Si el que accede a la aplicación es el Administrador, podrá hacer absolutamente todo lo que hacía hasta el momento. Pero si el que accede a la aplicación es un cliente, el cliente solo podrá ver y modificar los datos que tiene el club de él y podrá consultar las citas que tiene o ha tenido para los servicios del club.
+
+De esta forma, la aplicación que tenemos deberá modificarse para poder dar solución a lo que nos pide.
+
+·   El administrador tendrá como id el 0, como nombre Administrador, como nombre de usuario admin y como contraseña admin también. El resto de campos estarán vacíos. 
+
+·    Crear una nueva sección llamada ACCEDER
+
+·    Añadir todos los atributos que veáis convenientes a la tabla clientes.
+
+· Todas las contraseñas de la base de datos deberán ir codificadas. Para ello utilizaremos password_hash() y password_verify()
+
+El usuario anónimo o no autenticado:
+
+ El usuario solo podrá entrar en las secciones de inicio, testimonios, servicios y acceder.
+ En la sección SERVICIOS solo podrá ver el listado de los servicios ofertados.
+En la sección INICIO vera las ultimas 3 noticias y un testimonio aleatorio.
+En la sección TESTIMONIOS , puede ver todos los testimonios.
+En la sección ACCEDER el usuario podrá indicar su nombre de usuario y su contraseña para acceder a la aplicación.
+ La aplicación deberá comprobar que el usuario existe y que la contraseña es correcta y si todo está bien se le permitirá acceder a su zona privada.
+En este momento pueden haber accedido dos tipos diferentes de usuarios:
+
+Administrador:
+
+o   Si el que accede a la aplicación es el administrador, éste podrá hacer en la aplicación TODO lo que podía hacer hasta ahora. Es decir: podrá hacer con socios, servicios, noticias o citas lo mismo que podía hacer hasta ahora.
+
+  No puede ver ni modificar su información de usuario.
+o   De los testimonios podrá ver la lista completa.
+
+      Podrá hacer lo mismo que en la versión anterior, ver las noticias paginadamente de 4 en 4 e insertar noticias nuevas.
+o   La sección PRODUCTOS tendrá las capacidades descritas en la actividad de la unidad 11 y 12 del módulo de Desarrollo Web en Entorno Servidor.
+
+o   Una vez identificado el administrador, si accede a la sección Inicio deberá ver todas las secciones que veía antes pero el botón acceder habrá cambiado por un nuevo botón “Cerrar sesión de Administrador”. Y esto será así hasta que el usuario cierre la sesión.
+
+Socio/cliente:
+
+o   Si el que accede a la aplicación es un socio del club, éste podrá únicamente ver lo que veía el usuario no identificado más:
+
+o   Inicio: página principal igual que estaba.
+
+o   Mis datos personales: en esta sección el socio podrá ver los datos personales que la empresa tiene de él. Además, se le permitirá modificar algunos datos. Sólo podrá modificar la contraseña, la foto o el teléfono, nunca dni, nombre o nombre de usuario.
+
+o   Mis citas: en esta sección el socio podrá ver las citas que ha tenido o tendrá en el club. Pero sólo consultarlas, nunca borrarlas o modificarlas.
+
+o   Deberá ver un calendario con las mismas funcionalidades que las del administrador, pero sólo con sus citas. De cada cita debe poder ver el nombre del servicio solicitado, la fecha y la hora.
+
+o   La sección TESTIMONIOS podrá enviarlos y quedarán registrados con su usuario.
+
+o   La sección PRODUCTOS tendrá las capacidades descritas en la actividad de la unidad 6 y 7 del módulo de Desarrollo Web en Entorno Cliente.
+
+      Podrá ver todos las noticias paginadamente de 4 en 4, pero no puede añadir nuevas.
+o   Una vez el usuario se ha identificado correctamente, si accede a la sección Inicio, deberá ver en el menú las secciones indicadas y un botón “Cerrar sesión de XXX”. Y esto será así hasta que el usuario cierre la sesión.
+
+Se valorará para nota:
+Usabilidad de la aplicación web de manera que proporciona una experiencia de usuario optima.
+Diseño de la aplicación atractivo, completo y simple.

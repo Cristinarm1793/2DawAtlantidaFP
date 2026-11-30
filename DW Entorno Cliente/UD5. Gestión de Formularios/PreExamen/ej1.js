@@ -9,5 +9,5 @@ innerHTML. Se ejecuta una única vez al cargar. */
 const parrafosStock = document.querySelectorAll(".stock");
 
 for (const parrafo of parrafosStock) {
-  parrafo.textContent = parrafo.textContent + " - disponible";
+  parrafo.textContent += " - disponible";
 }
