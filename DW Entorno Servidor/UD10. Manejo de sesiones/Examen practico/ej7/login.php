@@ -1,4 +1,6 @@
 <?php
+//Login simulado
+
 session_start();
 
 $hayError = $_GET['error'] ?? '';
@@ -6,16 +8,18 @@ $hayError = $_GET['error'] ?? '';
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar session</title>
 </head>
+
 <body>
     Iniciar session
-    <?php if($hayError): ?>
+    <?php if ($hayError): ?>
         <p>Error login</p>
-    <?php endif; ?>    
+    <?php endif; ?>
 
     <form action="procesar_login.php" method="POST">
         <label for="">Usuaro</label>
@@ -25,4 +29,5 @@ $hayError = $_GET['error'] ?? '';
         <button type="submit">Enviar</button>
     </form>
 </body>
+
 </html>

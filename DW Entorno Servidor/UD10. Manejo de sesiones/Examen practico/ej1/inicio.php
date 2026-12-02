@@ -1,9 +1,8 @@
-<?php 
+<?php
+// Iniciar una sesión 
 
 session_start();
 
-$_SESSION['usuario]'] = 'Lucia';
+$_SESSION['usuario'] = 'Cristina';
 
-echo "Sesion iniciazda";
-
-?>
+echo "Sesion iniciada";

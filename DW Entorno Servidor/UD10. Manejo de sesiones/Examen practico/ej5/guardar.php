@@ -1,4 +1,5 @@
 <?php
+// Compartir datos entre páginas
 
 session_start();
 
@@ -7,5 +8,3 @@ $_SESSION['rol'] = "alumno";
 
 header('Location: panel.php');
 exit;
-
-?>
