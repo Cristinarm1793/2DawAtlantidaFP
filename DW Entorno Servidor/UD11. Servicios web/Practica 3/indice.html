@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo de muebles</title>
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <h1>Catálogo de muebles</h1>
+
+    <form id="filtros">
+
+        <input type="text" id="title" placeholder="Nombre del mueble">
+
+        <select id="company">
+            <option value="">Todas las empresas</option>
+            <option value="Marcos">Marcos</option>
+            <option value="ikea">IKEA</option>
+            <option value="Conforama">Conforama</option>
+        </select>
+
+        <select id="price">
+            <option value="">Todos los precios</option>
+            <option value="50">Hasta 50 €</option>
+            <option value="100">Hasta 100 €</option>
+            <option value="150">Hasta 150 €</option>
+            <option value="200">Hasta 200 €</option>
+        </select>
+
+        <select id="limit">
+            <option value="3">3 muebles por página</option>
+            <option value="5">5 muebles por página</option>
+            <option value="10">10 muebles por página</option>
+        </select>
+
+    <button type="submit">Buscar</button>
+
+
+    </form>
+
+    <p id="mensaje"></p>
+
+    <div id="catalogo"></div>
+
+    <button id="anterior">Anterior</button>
+
+    <span id="pagina"></span>
+
+    <button id="siguiente">Siguiente</button>
+
+</body>
+
+</html>
